@@ -1,0 +1,16 @@
+[project]
+name = "ssh-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.118.2",
+    "fastmcp>=2.12.3",
+    "nest-asyncio>=1.6.0",
+    "ollama>=0.6.0",
+    "paramiko>=4.0.0",
+    "python-dotenv>=1.1.1",
+    "uvicorn>=0.37.0",
+]
